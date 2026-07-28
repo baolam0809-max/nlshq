@@ -1,0 +1,6 @@
+{
+  "name": "EduNLS AI - Tích Hợp Năng Lực Số Vào Kế Hoạch Bài Dạy",
+  "description": "Hệ thống AI tự động phân tích Kế hoạch bài dạy (CV 5512), đối chiếu và tích hợp Năng lực số (TT 02/2025) và Trí tuệ nhân tạo (QĐ 3439) xuất file Word.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
